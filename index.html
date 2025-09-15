@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Adulteration Awareness</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-alt"></i>
+                <span>FoodGuard</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#types" class="nav-link">Types</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#detection" class="nav-link">Detection</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#prevention" class="nav-link">Prevention</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="highlight">Protect</span> Your Health
+                    <br>From <span class="highlight">Food Adulteration</span>
+                </h1>
+                <p class="hero-description">
+                    Learn how to identify, detect, and prevent food adulteration to ensure the safety and quality of what you consume.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('about')">
+                        <i class="fas fa-play"></i>
+                        Learn More
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('detection')">
+                        <i class="fas fa-search"></i>
+                        Detection Methods
+                    </button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="food-icons">
+                    <div class="food-icon" data-food="milk">
+                        <i class="fas fa-wine-bottle"></i>
+                    </div>
+                    <div class="food-icon" data-food="oil">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <div class="food-icon" data-food="spice">
+                        <i class="fas fa-pepper-hot"></i>
+                    </div>
+                    <div class="food-icon" data-food="grain">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                </div>
+                <div class="warning-signal">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What is Food Adulteration?</h2>
+                <p class="section-subtitle">Understanding the hidden dangers in our food</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="info-card">
+                        <div class="card-icon">
+                            <i class="fas fa-info-circle"></i>
+                        </div>
+                        <h3>Definition</h3>
+                        <p>Food adulteration is the process of adding inferior, harmful, or cheaper substances to food products to increase quantity, improve appearance, or reduce costs.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-icon">
+                            <i class="fas fa-heart-broken"></i>
+                        </div>
+                        <h3>Health Impact</h3>
+                        <p>Adulterated food can cause serious health issues including food poisoning, allergies, organ damage, and even life-threatening conditions.</p>
+                    </div>
+                    <div class="info-card">
+                        <div class="card-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3>Global Concern</h3>
+                        <p>Food adulteration affects millions worldwide, with developing countries being particularly vulnerable to this widespread issue.</p>
+                    </div>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="25">0</div>
+                        <div class="stat-label">% of Food Products</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="420000">0</div>
+                        <div class="stat-label">Annual Deaths</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" data-target="600">0</div>
+                        <div class="stat-label">Million Affected</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types Section -->
+    <section id="types" class="types">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Common Types of Adulteration</h2>
+                <p class="section-subtitle">Know what to look for in different food categories</p>
+            </div>
+            <div class="types-grid">
+                <div class="type-card" data-type="dairy">
+                    <div class="card-header">
+                        <i class="fas fa-wine-bottle"></i>
+                        <h3>Dairy Products</h3>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Water added to milk</li>
+                            <li>Starch in milk powder</li>
+                            <li>Vegetable oil in ghee</li>
+                            <li>Urea in milk</li>
+                        </ul>
+                        <button class="card-btn" onclick="showDetectionMethod('dairy')">
+                            <i class="fas fa-microscope"></i>
+                            Detection Methods
+                        </button>
+                    </div>
+                </div>
+                <div class="type-card" data-type="spices">
+                    <div class="card-header">
+                        <i class="fas fa-pepper-hot"></i>
+                        <h3>Spices & Condiments</h3>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Brick powder in chili powder</li>
+                            <li>Starch in turmeric</li>
+                            <li>Artificial colors in saffron</li>
+                            <li>Lead chromate in turmeric</li>
+                        </ul>
+                        <button class="card-btn" onclick="showDetectionMethod('spices')">
+                            <i class="fas fa-microscope"></i>
+                            Detection Methods
+                        </button>
+                    </div>
+                </div>
+                <div class="type-card" data-type="oils">
+                    <div class="card-header">
+                        <i class="fas fa-tint"></i>
+                        <h3>Cooking Oils</h3>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Argemone oil in mustard oil</li>
+                            <li>Mineral oil in edible oils</li>
+                            <li>Palm oil in olive oil</li>
+                            <li>Used oil recycling</li>
+                        </ul>
+                        <button class="card-btn" onclick="showDetectionMethod('oils')">
+                            <i class="fas fa-microscope"></i>
+                            Detection Methods
+                        </button>
+                    </div>
+                </div>
+                <div class="type-card" data-type="grains">
+                    <div class="card-header">
+                        <i class="fas fa-seedling"></i>
+                        <h3>Grains & Pulses</h3>
+                    </div>
+                    <div class="card-content">
+                        <ul>
+                            <li>Stones in rice</li>
+                            <li>Kesari dal in arhar dal</li>
+                            <li>Artificial colors in pulses</li>
+                            <li>Pesticide residues</li>
+                        </ul>
+                        <button class="card-btn" onclick="showDetectionMethod('grains')">
+                            <i class="fas fa-microscope"></i>
+                            Detection Methods
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detection Section -->
+    <section id="detection" class="detection">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Detection Methods</h2>
+                <p class="section-subtitle">Simple tests you can perform at home</p>
+            </div>
+            <div class="detection-content">
+                <div class="detection-tabs">
+                    <button class="tab-btn active" data-tab="milk">Milk</button>
+                    <button class="tab-btn" data-tab="oil">Oil</button>
+                    <button class="tab-btn" data-tab="spice">Spices</button>
+                    <button class="tab-btn" data-tab="grain">Grains</button>
+                </div>
+                <div class="detection-panels">
+                    <div class="detection-panel active" id="milk-panel">
+                        <div class="panel-content">
+                            <h3>Milk Adulteration Tests</h3>
+                            <div class="test-methods">
+                                <div class="test-method">
+                                    <h4><i class="fas fa-tint"></i> Water Test</h4>
+                                    <p>Put a drop of milk on a polished surface. Pure milk flows slowly and leaves a white trail, while adulterated milk flows quickly.</p>
+                                </div>
+                                <div class="test-method">
+                                    <h4><i class="fas fa-flask"></i> Urea Test</h4>
+                                    <p>Mix milk with soybean powder. If it turns yellow, urea is present. Pure milk remains white.</p>
+                                </div>
+                                <div class="test-method">
+                                    <h4><i class="fas fa-microscope"></i> Starch Test</h4>
+                                    <p>Add iodine solution to milk. If it turns blue, starch is present. Pure milk remains unchanged.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detection-panel" id="oil-panel">
+                        <div class="panel-content">
+                            <h3>Oil Adulteration Tests</h3>
+                            <div class="test-methods">
+                                <div class="test-method">
+                                    <h4><i class="fas fa-thermometer-half"></i> Refrigeration Test</h4>
+                                    <p>Put oil in refrigerator. Pure oil solidifies, while adulterated oil remains liquid.</p>
+                                </div>
+                                <div class="test-method">
+                                    <h4><i class="fas fa-eye"></i> Color Test</h4>
+                                    <p>Check for unnatural colors. Pure oils have natural, consistent colors without artificial brightening.</p>
+                                </div>
+                                <div class="test-method">
+                                    <h4><i class="fas fa-nose"></i> Smell Test</h4>
+                                    <p>Pure oils have natural, pleasant aromas. Adulterated oils may have chemical or rancid smells.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detection-panel" id="spice-panel">
+                        <div class="panel-content">
+                            <h3>Spice Adulteration Tests</h3>
+                            <div class="test-methods">
+                                <div class="test-method">
+                                    <h4><i class="fas fa-palette"></i> Color Test</h4>
+                                    <p>Rub spices on white paper. Pure spices leave natural colors, while adulterated ones leave artificial bright colors.</p>
+                                </div>
+                                <div class="test-method">
+                                    <h4><i class="fas fa-water"></i> Water Test</h4>
+                                    <p>Add spices to water. Pure spices sink, while adulterated ones may float or show unnatural behavior.</p>
+                                </div>
+                                <div class="test-method">
+                                    <h4><i class="fas fa-hand-paper"></i> Texture Test</h4>
+                                    <p>Feel the texture. Pure spices have natural, consistent textures, while adulterated ones may feel gritty or artificial.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="detection-panel" id="grain-panel">
+                        <div class="panel-content">
+                            <h3>Grain Adulteration Tests</h3>
+                            <div class="test-methods">
+                                <div class="test-method">
+                                    <h4><i class="fas fa-search"></i> Visual Inspection</h4>
+                                    <p>Look for foreign particles, stones, or unnatural colors. Pure grains have consistent appearance.</p>
+                                </div>
+                                <div class="test-method">
+                                    <h4><i class="fas fa-balance-scale"></i> Density Test</h4>
+                                    <p>Check grain density. Pure grains have consistent weight and density, while adulterated ones may vary.</p>
+                                </div>
+                                <div class="test-method">
+                                    <h4><i class="fas fa-seedling"></i> Germination Test</h4>
+                                    <p>Soak grains in water. Pure grains germinate naturally, while adulterated ones may not or show abnormal growth.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prevention Section -->
+    <section id="prevention" class="prevention">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Prevention Tips</h2>
+                <p class="section-subtitle">How to protect yourself and your family</p>
+            </div>
+            <div class="prevention-grid">
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3>Buy from Trusted Sources</h3>
+                    <p>Purchase food items from reputable stores and certified vendors who follow proper food safety standards.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Check Certifications</h3>
+                    <p>Look for quality certifications like FSSAI, ISI, or organic certifications on food packaging.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Visual Inspection</h3>
+                    <p>Always examine food items for unusual colors, textures, or smells before purchasing or consuming.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Home Testing</h3>
+                    <p>Perform simple detection tests at home using common household items to verify food quality.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Check Expiry Dates</h3>
+                    <p>Always check manufacturing and expiry dates to ensure you're buying fresh, unexpired products.</p>
+                </div>
+                <div class="prevention-card">
+                    <div class="card-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Report Suspicious Products</h3>
+                    <p>Report any suspected adulterated food to local food safety authorities for investigation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Quiz Section -->
+    <section class="quiz-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Test Your Knowledge</h2>
+                <p class="section-subtitle">Take our interactive quiz to learn more about food adulteration</p>
+            </div>
+            <div class="quiz-container">
+                <div class="quiz-question" id="quiz-question">
+                    <h3>What is the most common adulterant in milk?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-option" data-answer="water">Water</button>
+                        <button class="quiz-option" data-answer="sugar">Sugar</button>
+                        <button class="quiz-option" data-answer="salt">Salt</button>
+                        <button class="quiz-option" data-answer="oil">Oil</button>
+                    </div>
+                </div>
+                <div class="quiz-result" id="quiz-result" style="display: none;">
+                    <div class="result-content">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Correct!</h3>
+                        <p>Water is indeed the most common adulterant in milk, used to increase volume and reduce costs.</p>
+                        <button class="btn btn-primary" onclick="nextQuestion()">Next Question</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">Have questions or need help? We're here to assist you.</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 9876543210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@foodguard.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Pradhikaran Street<br>Pune, Maharashtra-411044</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fas fa-paper-plane"></i>
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>FoodGuard</span>
+                    </div>
+                    <p>Protecting your health through food safety awareness and education.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#types">Types</a></li>
+                        <li><a href="#detection">Detection</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#prevention">Prevention Tips</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get updates on food safety tips and alerts.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 FoodGuard. All rights reserved. | Made with <i class="fas fa-heart"></i> for food safety</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
